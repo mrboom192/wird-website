@@ -1,4 +1,4 @@
-/* eslint-disable @next/next/no-img-element */
+import AppStoreButton from "./app-store-button";
 
 export function CTA() {
   return (
@@ -22,18 +22,7 @@ export function CTA() {
           together
         </p>
 
-        <a
-          href="https://apps.apple.com/app/id6749483583"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-block"
-        >
-          <img
-            src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&amp;releaseDate=1442361600"
-            alt="Download on the App Store"
-            className="w-48 h-auto mx-auto"
-          />
-        </a>
+        <AppStoreButton />
       </div>
     </section>
   );

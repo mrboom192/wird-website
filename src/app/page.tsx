@@ -1,5 +1,3 @@
-/* eslint-disable @next/next/no-img-element */
-
 import { CTA } from "@/components/cta";
 import { Features } from "@/components/features";
 import { Footer } from "@/components/footer";
